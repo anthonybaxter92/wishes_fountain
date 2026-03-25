@@ -1,0 +1,51 @@
+/*---------- BANNER ----------*/
+
+/* INFO
+   Banner Graphic must be at least the height of .banner + height of parent element (in this case the header)
+   e.g.  .banner { height: 22em }
+         .header { height: 3.5em }
+         22em + 3.5em = 25.5em
+         25.5em * 16px = 408px
+         => Banner Graphic must be at least 408px height!
+
+Graphic: http://unsplash.com/post/81123587039/download-by-wojtek-witkowski
+*/
+
+.banner {
+	/*background: url(dashboard/posts_assets/banners/What-is-it-like-working-in-IT.jpg) no-repeat fixed 50% 0;*/
+    background: var(--banner) no-repeat fixed 50% 0;
+    background-size: 100% auto;
+	height: 12em;
+	position: relative;
+	overflow: hidden;
+	width: 100%;
+}
+
+.banner-text {
+  color: #fff;
+  font-size: 1.25em;
+  left: 0;
+  position: absolute;
+  top: 25%;
+  text-align: center;
+  text-shadow: 0 0px 2px rgba(0, 0, 0, .5);
+  width: 100%; 
+}
+
+/* Results */
+
+.no-results {
+  background: #fff;
+  border-radius: 2px;
+  /*display: inline-block;*/
+  height: 100px;
+  /*margin: 1rem;*/
+  position: relative;
+  width: 700px;
+  margin-right: auto;
+  margin-left: auto;
+    
+  box-shadow: 0 14px 28px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.22);
+}
+
+/* search */
